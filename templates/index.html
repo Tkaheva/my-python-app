@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Мое приложение{% endblock %}
+{% block content %}
+    <h1>🚀 Мое улучшенное приложение v2.0</h1>
+    <div class="info">
+        <h2>О приложении</h2>
+        <p><strong>Статус:</strong> ✅ Успешно работает на PythonAnywhere</p>
+        <p><strong>Студент:</strong> {{ student_name }}</p>
+        <p><strong>Группа:</strong> {{ student_group }}</p>
+        <p><strong>Время на сервере:</strong> {{ current_time }}</p>
+    </div>
+{% endblock %}
