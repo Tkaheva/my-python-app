@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Функции{% endblock %}
+{% block content %}
+    <h1>🎯 Функции приложения</h1>
+    <div class="feature">
+        <h3>📊 Главная страница</h3>
+        <p>Оформленная страница с информацией о приложении и временем сервера.</p>
+    </div>
+    <div class="feature">
+        <h3>🔧 JSON API</h3>
+        <p>Endpoint <code>/info</code> возвращает метаданные в формате JSON.</p>
+    </div>
+    <div class="feature">
+        <h3>⚡ Автоматическое обновление</h3>
+        <p>Приложение перезагружается при изменениях в режиме отладки.</p>
+    </div>
+    <a href="{{ url_for('index') }}">← Назад на главную</a>
+{% endblock %}
